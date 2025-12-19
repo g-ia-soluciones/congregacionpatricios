@@ -1,0 +1,20 @@
+:root{
+  --bg:#0b0f14;
+  --card:#0f1622;
+  --border:#202a36;
+  --text:#e8eef6;
+  --muted:#9aa9bd;
+  --chip:#1b2a44;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Arial;background:var(--bg);color:var(--text)}
+header.top{border-bottom:1px solid var(--border);padding:14px}
+.brand{display:flex;gap:12px}
+.logo{width:44px;height:44px;border-radius:14px;background:#12233a;display:flex;align-items:center;justify-content:center;font-weight:800}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+a{color:#9cc6ff;text-decoration:none;padding:8px 12px;border-radius:12px;background:#111826;border:1px solid var(--border)}
+a.active{background:var(--chip)}
+main{padding:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:14px}
+.muted{color:var(--muted)}
+.small{font-size:12px}
